@@ -1,0 +1,2248 @@
+{
+ "base": "900.63",
+ "ant": "5",
+ "tri": "28.752",
+ "pagas": {
+  "310": "1458.18",
+  "327": "763.52",
+  "336": "1290.94",
+  "341": "1488.94"
+ },
+ "dest": "550.01",
+ "esp": "1092.52",
+ "hx": "31.6837",
+ "sFest": "3.94",
+ "sNoct": "2.69",
+ "sSab": "2.36",
+ "rate": {
+  "74": "31.55",
+  "75": "78.65",
+  "76": "21.50",
+  "85": "18.88",
+  "179": "14.03",
+  "3550": "114",
+  "R3": ""
+ },
+ "irpf": "0",
+ "ded": {
+  "471": "16",
+  "500": "0",
+  "700": "0",
+  "909": "0",
+  "931": "0",
+  "20910": "0"
+ },
+ "months": {
+  "2026-11": {
+   "extras": [],
+   "c": {
+    "74": 4,
+    "76": 7,
+    "85": 3,
+    "179": 7,
+    "3550": 4
+   },
+   "hrs": {},
+   "fromCal": true,
+   "adel16": false,
+   "p": {},
+   "irpf": "24.35",
+   "ss": {
+    "909": "313.50",
+    "931": "4.74"
+   },
+   "cfg": {
+    "ded": {
+     "471": "16",
+     "20910": "0"
+    }
+   },
+   "manualC": false,
+   "noDev": false,
+   "bolN": {
+    "3550": 0
+   },
+   "cobra": {
+    "loc": 0
+   },
+   "cobrar": false,
+   "diferir": true,
+   "min16": "on",
+   "diferirRed": true
+  },
+  "2026-10": {
+   "extras": [
+    {
+     "n": "ROTACIÓN 1",
+     "amt": "62.92"
+    }
+   ],
+   "c": {
+    "74": 5,
+    "76": 6,
+    "85": 3,
+    "179": 4
+   },
+   "hrs": {
+    "tot": "0",
+    "noct": "0",
+    "fest": "0",
+    "sab": "0"
+   },
+   "fromCal": true,
+   "adel16": false,
+   "p": {},
+   "min16": "on",
+   "manualC": true,
+   "bolN": {
+    "74": 1,
+    "76": 0,
+    "85": 2,
+    "179": 0,
+    "3550": 0
+   },
+   "cobra": {
+    "c76": 0,
+    "c85": 0,
+    "c179": 2
+   },
+   "ss": {
+    "909": "310.54",
+    "931": "4.70"
+   },
+   "irpf": "24.23",
+   "cfg": {
+    "ded": {
+     "20910": "0"
+    }
+   },
+   "diferirRed": true,
+   "diferir": true
+  },
+  "2026-09": {
+   "extras": [],
+   "c": {
+    "74": 3,
+    "76": 6,
+    "85": 3,
+    "179": 6
+   },
+   "hrs": {
+    "tot": "0",
+    "noct": "0",
+    "fest": "0",
+    "sab": "0"
+   },
+   "fromCal": true,
+   "adel16": false,
+   "p": {},
+   "ss": {
+    "909": "337.19",
+    "931": "5.10"
+   },
+   "irpf": "35.74",
+   "cfg": {
+    "ded": {
+     "20910": "18.13"
+    }
+   },
+   "manualC": true,
+   "bolN": {
+    "74": 0,
+    "76": 0,
+    "85": 0,
+    "179": 0,
+    "3550": 1
+   },
+   "cobra": {
+    "c76": 0
+   },
+   "diferir": false,
+   "diferirRed": false
+  },
+  "2026-08": {
+   "extras": [],
+   "c": {},
+   "hrs": {
+    "tot": "0",
+    "noct": "0",
+    "fest": "0",
+    "sab": "0"
+   },
+   "fromCal": true,
+   "adel16": false,
+   "p": {},
+   "ss": {
+    "909": "337.19",
+    "931": "5.10"
+   },
+   "irpf": "34.22",
+   "cfg": {
+    "ded": {
+     "20910": "13.27"
+    }
+   }
+  },
+  "2026-07": {
+   "extras": [],
+   "c": {},
+   "hrs": {
+    "tot": "0",
+    "noct": "0",
+    "fest": "0",
+    "sab": "0"
+   },
+   "fromCal": true,
+   "adel16": false,
+   "p": {
+    "327": true,
+    "336": true
+   },
+   "min16": "off",
+   "irpf": "23.50",
+   "ss": {
+    "909": "261.89",
+    "931": "3.95"
+   },
+   "noDev": false
+  },
+  "2026-06": {
+   "extras": [
+    {
+     "n": "EXTRAORDINARIA JUNIO",
+     "amt": "1458.18"
+    },
+    {
+     "n": "ESPECÍFICO ADICIONAL JUNIO",
+     "amt": "1488.94"
+    }
+   ],
+   "c": {
+    "3550": 0
+   },
+   "hrs": {
+    "tot": "0",
+    "noct": "0",
+    "fest": "0",
+    "sab": "0"
+   },
+   "fromCal": true,
+   "adel16": false,
+   "p": {
+    "310": false
+   },
+   "irpf": "23.47",
+   "ss": {
+    "909": "259.75",
+    "931": "3.93"
+   },
+   "noDev": false,
+   "manualLoc": true,
+   "bolN": {
+    "3550": 0
+   },
+   "cobra": {
+    "loc": 0
+   },
+   "diferir": true,
+   "min16": "off",
+   "diferirRed": true
+  },
+  "2026-05": {
+   "extras": [],
+   "c": {
+    "3550": 0
+   },
+   "hrs": {
+    "tot": "0",
+    "noct": "0",
+    "fest": "0",
+    "sab": "0"
+   },
+   "fromCal": true,
+   "adel16": false,
+   "p": {},
+   "min16": "off",
+   "ss": {
+    "909": "263.41",
+    "931": "3.98"
+   },
+   "irpf": "23.42",
+   "bolN": {
+    "3550": 0
+   },
+   "cobra": {
+    "loc": 0
+   },
+   "manualLoc": true,
+   "noDev": false
+  },
+  "2026-04": {
+   "extras": [
+    {
+     "n": "ESPECÍFICO (JDA. SÁBADOS)",
+     "amt": "-37.76"
+    }
+   ],
+   "c": {
+    "74": 5,
+    "75": 0,
+    "76": 9,
+    "85": 0,
+    "179": 9
+   },
+   "hrs": {
+    "tot": "0",
+    "noct": "0",
+    "sab": "0"
+   },
+   "fromCal": false,
+   "adel16": false,
+   "p": {},
+   "irpf": "23.42",
+   "ss": {
+    "909": "296.32",
+    "931": "4.48"
+   },
+   "diferir": false,
+   "min16": "off",
+   "manualC": true,
+   "noDev": false
+  },
+  "2026-03": {
+   "extras": [],
+   "c": {},
+   "hrs": {
+    "tot": "0",
+    "noct": "0",
+    "fest": "0",
+    "sab": "0"
+   },
+   "fromCal": true,
+   "adel16": false,
+   "p": {},
+   "min16": "off",
+   "irpf": "23.15",
+   "ss": {
+    "909": "296.32",
+    "931": "4.48"
+   },
+   "cfg": {
+    "ded": {
+     "20910": "0"
+    }
+   },
+   "noDev": false
+  },
+  "2026-02": {
+   "extras": [
+    {
+     "n": "ATRASOS G. VARIABLE ",
+     "amt": "3308.79"
+    }
+   ],
+   "c": {},
+   "hrs": {
+    "tot": "0",
+    "noct": "0",
+    "fest": "0",
+    "sab": "0"
+   },
+   "fromCal": true,
+   "adel16": false,
+   "p": {},
+   "irpf": "23.03",
+   "ss": {
+    "909": "296.32",
+    "931": "4.48"
+   },
+   "cfg": {
+    "ded": {
+     "20910": "4.33"
+    }
+   },
+   "min16": "off",
+   "noDev": false
+  },
+  "2026-01": {
+   "extras": [
+    {
+     "n": "LOCALIZACIONES AÑO ANTERIOR",
+     "amt": "-1026"
+    }
+   ],
+   "c": {
+    "74": 8,
+    "76": 7,
+    "85": 1,
+    "179": 6
+   },
+   "hrs": {
+    "tot": "0",
+    "noct": "0",
+    "fest": "0",
+    "sab": "0"
+   },
+   "fromCal": true,
+   "adel16": false,
+   "p": {
+    "327": true,
+    "336": true
+   },
+   "irpf": "23.62",
+   "ss": {
+    "909": "296.32",
+    "931": "4.48"
+   },
+   "noDev": false
+  },
+  "2026-12": {
+   "extras": [],
+   "c": {
+    "74": 4,
+    "76": 7,
+    "85": 3,
+    "179": 7,
+    "3550": 3
+   },
+   "hrs": {
+    "tot": "0",
+    "noct": "0",
+    "fest": "0",
+    "sab": "0"
+   },
+   "fromCal": true,
+   "adel16": false,
+   "p": {
+    "310": true,
+    "341": true
+   },
+   "min16": "on",
+   "bolN": {
+    "3550": 1
+   },
+   "cobra": {
+    "loc": 0,
+    "c74": 0
+   },
+   "manualLoc": true,
+   "diferirRed": true,
+   "diferir": true
+  },
+  "2027-01": {
+   "extras": [],
+   "c": {
+    "74": 4,
+    "76": 7,
+    "85": 3,
+    "179": 7,
+    "3550": 0
+   },
+   "hrs": {
+    "tot": "0",
+    "noct": "0",
+    "fest": "0",
+    "sab": "0"
+   },
+   "fromCal": true,
+   "adel16": false,
+   "p": {},
+   "noDev": false
+  }
+ },
+ "saved": {
+  "2026-01": {
+   "mes": "2026-01",
+   "guardada": "2026-11-26T17:37:34.096Z",
+   "bombero": "",
+   "dev": [
+    [
+     1,
+     "SUELDO BASE",
+     900.63
+    ],
+    [
+     2,
+     "ANTIGÜEDAD",
+     143.76
+    ],
+    [
+     3,
+     "COMPLEMENTO DE DESTINO",
+     550.01
+    ],
+    [
+     4,
+     "COMPLEMENTO ESPECÍFICO (T)",
+     1092.52
+    ],
+    [
+     74,
+     "ESPECÍFICO (FESTIVIDAD)",
+     252.4
+    ],
+    [
+     76,
+     "ESPECÍFICO (NOCTURNIDAD)",
+     150.5
+    ],
+    [
+     85,
+     "ESPECÍFICO (JDA. SÁBADOS)",
+     18.88
+    ],
+    [
+     179,
+     "ESPECÍFICO (ROTACIÓN 2)",
+     84.18
+    ],
+    [
+     327,
+     "PRODUCT. VARIABLE 2ª SEMESTRE",
+     763.52
+    ],
+    [
+     336,
+     "PRODUCT. FIJA 2º SEMESTRE",
+     1290.94
+    ],
+    [
+     "X1",
+     "LOCALIZACIONES AÑO ANTERIOR",
+     -1026
+    ]
+   ],
+   "ret": [
+    [
+     471,
+     "CUOTA SINDICAL",
+     16
+    ],
+    [
+     909,
+     "CUOTA OBRERA CONT.GRALS.",
+     296.32
+    ],
+    [
+     931,
+     "CUOTA OBRERA CONT.PROF.",
+     4.48
+    ],
+    [
+     962,
+     "RETENCION A CUENTA IRPF",
+     997.08
+    ]
+   ],
+   "total": 4221.34,
+   "totRet": 1313.88,
+   "pct": 23.62,
+   "net": 2907.46
+  },
+  "2026-02": {
+   "mes": "2026-02",
+   "guardada": "2026-11-26T17:37:41.599Z",
+   "bombero": "",
+   "dev": [
+    [
+     1,
+     "SUELDO BASE",
+     900.63
+    ],
+    [
+     2,
+     "ANTIGÜEDAD",
+     143.76
+    ],
+    [
+     3,
+     "COMPLEMENTO DE DESTINO",
+     550.01
+    ],
+    [
+     4,
+     "COMPLEMENTO ESPECÍFICO (T)",
+     1092.52
+    ],
+    [
+     74,
+     "ESPECÍFICO (FESTIVIDAD)",
+     63.1
+    ],
+    [
+     76,
+     "ESPECÍFICO (NOCTURNIDAD)",
+     129
+    ],
+    [
+     85,
+     "ESPECÍFICO (JDA. SÁBADOS)",
+     56.64
+    ],
+    [
+     179,
+     "ESPECÍFICO (ROTACIÓN 2)",
+     84.18
+    ],
+    [
+     "X1",
+     "ATRASOS G. VARIABLE ",
+     3308.79
+    ]
+   ],
+   "ret": [
+    [
+     471,
+     "CUOTA SINDICAL",
+     16
+    ],
+    [
+     909,
+     "CUOTA OBRERA CONT.GRALS.",
+     296.32
+    ],
+    [
+     931,
+     "CUOTA OBRERA CONT.PROF.",
+     4.48
+    ],
+    [
+     962,
+     "RETENCION A CUENTA IRPF",
+     1457.48
+    ],
+    [
+     20910,
+     "Cuota Empleado C.AdicSolidaria",
+     4.33
+    ]
+   ],
+   "total": 6328.63,
+   "totRet": 1778.61,
+   "pct": 23.03,
+   "net": 4550.02
+  },
+  "2026-03": {
+   "mes": "2026-03",
+   "guardada": "2026-11-26T17:37:47.026Z",
+   "bombero": "",
+   "dev": [
+    [
+     1,
+     "SUELDO BASE",
+     900.63
+    ],
+    [
+     2,
+     "ANTIGÜEDAD",
+     143.76
+    ],
+    [
+     3,
+     "COMPLEMENTO DE DESTINO",
+     550.01
+    ],
+    [
+     4,
+     "COMPLEMENTO ESPECÍFICO (T)",
+     1092.52
+    ],
+    [
+     74,
+     "ESPECÍFICO (FESTIVIDAD)",
+     94.65
+    ],
+    [
+     76,
+     "ESPECÍFICO (NOCTURNIDAD)",
+     129
+    ],
+    [
+     85,
+     "ESPECÍFICO (JDA. SÁBADOS)",
+     56.64
+    ],
+    [
+     179,
+     "ESPECÍFICO (ROTACIÓN 2)",
+     84.18
+    ]
+   ],
+   "ret": [
+    [
+     471,
+     "CUOTA SINDICAL",
+     16
+    ],
+    [
+     909,
+     "CUOTA OBRERA CONT.GRALS.",
+     296.32
+    ],
+    [
+     931,
+     "CUOTA OBRERA CONT.PROF.",
+     4.48
+    ],
+    [
+     962,
+     "RETENCION A CUENTA IRPF",
+     706.4
+    ]
+   ],
+   "total": 3051.39,
+   "totRet": 1023.2,
+   "pct": 23.15,
+   "net": 2028.19
+  },
+  "2026-04": {
+   "mes": "2026-04",
+   "guardada": "2026-11-26T17:37:53.159Z",
+   "bombero": "",
+   "dev": [
+    [
+     1,
+     "SUELDO BASE",
+     900.63
+    ],
+    [
+     2,
+     "ANTIGÜEDAD",
+     143.76
+    ],
+    [
+     3,
+     "COMPLEMENTO DE DESTINO",
+     550.01
+    ],
+    [
+     4,
+     "COMPLEMENTO ESPECÍFICO (T)",
+     1092.52
+    ],
+    [
+     74,
+     "ESPECÍFICO (FESTIVIDAD)",
+     157.75
+    ],
+    [
+     76,
+     "ESPECÍFICO (NOCTURNIDAD)",
+     193.5
+    ],
+    [
+     179,
+     "ESPECÍFICO (ROTACIÓN 2)",
+     126.27
+    ],
+    [
+     "X1",
+     "ESPECÍFICO (JDA. SÁBADOS)",
+     -37.76
+    ]
+   ],
+   "ret": [
+    [
+     471,
+     "CUOTA SINDICAL",
+     16
+    ],
+    [
+     909,
+     "CUOTA OBRERA CONT.GRALS.",
+     296.32
+    ],
+    [
+     931,
+     "CUOTA OBRERA CONT.PROF.",
+     4.48
+    ],
+    [
+     962,
+     "RETENCION A CUENTA IRPF",
+     732.27
+    ]
+   ],
+   "total": 3126.68,
+   "totRet": 1049.07,
+   "pct": 23.42,
+   "net": 2077.61
+  },
+  "2026-05": {
+   "mes": "2026-05",
+   "guardada": "2026-11-26T17:37:58.536Z",
+   "bombero": "",
+   "dev": [
+    [
+     1,
+     "SUELDO BASE",
+     900.63
+    ],
+    [
+     2,
+     "ANTIGÜEDAD",
+     143.76
+    ],
+    [
+     3,
+     "COMPLEMENTO DE DESTINO",
+     550.01
+    ],
+    [
+     4,
+     "COMPLEMENTO ESPECÍFICO (T)",
+     1092.52
+    ],
+    [
+     74,
+     "ESPECÍFICO (FESTIVIDAD)",
+     94.65
+    ],
+    [
+     76,
+     "ESPECÍFICO (NOCTURNIDAD)",
+     129
+    ],
+    [
+     85,
+     "ESPECÍFICO (JDA. SÁBADOS)",
+     56.64
+    ],
+    [
+     179,
+     "ESPECÍFICO (ROTACIÓN 2)",
+     84.18
+    ]
+   ],
+   "ret": [
+    [
+     471,
+     "CUOTA SINDICAL",
+     16
+    ],
+    [
+     909,
+     "CUOTA OBRERA CONT.GRALS.",
+     263.41
+    ],
+    [
+     931,
+     "CUOTA OBRERA CONT.PROF.",
+     3.98
+    ],
+    [
+     962,
+     "RETENCION A CUENTA IRPF",
+     714.64
+    ]
+   ],
+   "total": 3051.39,
+   "totRet": 998.03,
+   "pct": 23.42,
+   "net": 2053.36
+  },
+  "2026-06": {
+   "mes": "2026-06",
+   "guardada": "2026-11-26T17:38:03.519Z",
+   "bombero": "",
+   "dev": [
+    [
+     1,
+     "SUELDO BASE",
+     900.63
+    ],
+    [
+     2,
+     "ANTIGÜEDAD",
+     143.76
+    ],
+    [
+     3,
+     "COMPLEMENTO DE DESTINO",
+     550.01
+    ],
+    [
+     4,
+     "COMPLEMENTO ESPECÍFICO (T)",
+     1092.52
+    ],
+    [
+     74,
+     "ESPECÍFICO (FESTIVIDAD)",
+     94.65
+    ],
+    [
+     76,
+     "ESPECÍFICO (NOCTURNIDAD)",
+     129
+    ],
+    [
+     85,
+     "ESPECÍFICO (JDA. SÁBADOS)",
+     56.64
+    ],
+    [
+     179,
+     "ESPECÍFICO (ROTACIÓN 2)",
+     84.18
+    ],
+    [
+     "X1",
+     "EXTRAORDINARIA JUNIO",
+     1458.18
+    ],
+    [
+     "X2",
+     "ESPECÍFICO ADICIONAL JUNIO",
+     1488.94
+    ]
+   ],
+   "ret": [
+    [
+     471,
+     "CUOTA SINDICAL",
+     16
+    ],
+    [
+     909,
+     "CUOTA OBRERA CONT.GRALS.",
+     259.75
+    ],
+    [
+     931,
+     "CUOTA OBRERA CONT.PROF.",
+     3.93
+    ],
+    [
+     962,
+     "RETENCION A CUENTA IRPF",
+     1407.85
+    ]
+   ],
+   "total": 5998.51,
+   "totRet": 1687.53,
+   "pct": 23.47,
+   "net": 4310.98
+  },
+  "2026-07": {
+   "mes": "2026-07",
+   "guardada": "2026-11-26T17:38:09.976Z",
+   "bombero": "",
+   "dev": [
+    [
+     1,
+     "SUELDO BASE",
+     900.63
+    ],
+    [
+     2,
+     "ANTIGÜEDAD",
+     143.76
+    ],
+    [
+     3,
+     "COMPLEMENTO DE DESTINO",
+     550.01
+    ],
+    [
+     4,
+     "COMPLEMENTO ESPECÍFICO (T)",
+     1092.52
+    ],
+    [
+     74,
+     "ESPECÍFICO (FESTIVIDAD)",
+     126.2
+    ],
+    [
+     76,
+     "ESPECÍFICO (NOCTURNIDAD)",
+     129
+    ],
+    [
+     85,
+     "ESPECÍFICO (JDA. SÁBADOS)",
+     37.76
+    ],
+    [
+     179,
+     "ESPECÍFICO (ROTACIÓN 2)",
+     84.18
+    ],
+    [
+     327,
+     "PRODUCT. VARIABLE 2ª SEMESTRE",
+     763.52
+    ],
+    [
+     336,
+     "PRODUCT. FIJA 2º SEMESTRE",
+     1290.94
+    ]
+   ],
+   "ret": [
+    [
+     471,
+     "CUOTA SINDICAL",
+     16
+    ],
+    [
+     909,
+     "CUOTA OBRERA CONT.GRALS.",
+     261.89
+    ],
+    [
+     931,
+     "CUOTA OBRERA CONT.PROF.",
+     3.95
+    ],
+    [
+     962,
+     "RETENCION A CUENTA IRPF",
+     1202.85
+    ]
+   ],
+   "total": 5118.52,
+   "totRet": 1484.69,
+   "pct": 23.5,
+   "net": 3633.83
+  },
+  "2026-08": {
+   "mes": "2026-08",
+   "guardada": "2026-11-26T17:38:15.932Z",
+   "bombero": "",
+   "dev": [
+    [
+     1,
+     "SUELDO BASE",
+     900.63
+    ],
+    [
+     2,
+     "ANTIGÜEDAD",
+     143.76
+    ],
+    [
+     3,
+     "COMPLEMENTO DE DESTINO",
+     550.01
+    ],
+    [
+     4,
+     "COMPLEMENTO ESPECÍFICO (T)",
+     1092.52
+    ],
+    [
+     74,
+     "ESPECÍFICO (FESTIVIDAD)",
+     94.65
+    ],
+    [
+     76,
+     "ESPECÍFICO (NOCTURNIDAD)",
+     172
+    ],
+    [
+     85,
+     "ESPECÍFICO (JDA. SÁBADOS)",
+     75.52
+    ],
+    [
+     179,
+     "ESPECÍFICO (ROTACIÓN 2)",
+     112.24
+    ],
+    [
+     212,
+     "GRATIFICACION VARIABLE E.",
+     6501.35
+    ],
+    [
+     3550,
+     "LOCALIZACIÓN BOMBEROS",
+     456
+    ]
+   ],
+   "ret": [
+    [
+     471,
+     "CUOTA SINDICAL",
+     16
+    ],
+    [
+     909,
+     "CUOTA OBRERA CONT.GRALS.",
+     337.19
+    ],
+    [
+     931,
+     "CUOTA OBRERA CONT.PROF.",
+     5.1
+    ],
+    [
+     962,
+     "RETENCION A CUENTA IRPF",
+     3455.77
+    ],
+    [
+     20910,
+     "Cuota Empleado C.AdicSolidaria",
+     13.27
+    ]
+   ],
+   "total": 10098.68,
+   "totRet": 3827.33,
+   "pct": 34.22,
+   "net": 6271.35
+  },
+  "2026-09": {
+   "mes": "2026-09",
+   "guardada": "2026-11-26T17:38:19.314Z",
+   "bombero": "",
+   "dev": [
+    [
+     1,
+     "SUELDO BASE",
+     900.63
+    ],
+    [
+     2,
+     "ANTIGÜEDAD",
+     143.76
+    ],
+    [
+     3,
+     "COMPLEMENTO DE DESTINO",
+     550.01
+    ],
+    [
+     4,
+     "COMPLEMENTO ESPECÍFICO (T)",
+     1092.52
+    ],
+    [
+     74,
+     "ESPECÍFICO (FESTIVIDAD)",
+     94.65
+    ],
+    [
+     76,
+     "ESPECÍFICO (NOCTURNIDAD)",
+     129
+    ],
+    [
+     85,
+     "ESPECÍFICO (JDA. SÁBADOS)",
+     56.64
+    ],
+    [
+     179,
+     "ESPECÍFICO (ROTACIÓN 2)",
+     84.18
+    ],
+    [
+     212,
+     "GRATIFICACION VARIABLE E.",
+     8859.62
+    ],
+    [
+     3550,
+     "LOCALIZACIÓN BOMBEROS",
+     228
+    ]
+   ],
+   "ret": [
+    [
+     471,
+     "CUOTA SINDICAL",
+     16
+    ],
+    [
+     909,
+     "CUOTA OBRERA CONT.GRALS.",
+     337.19
+    ],
+    [
+     931,
+     "CUOTA OBRERA CONT.PROF.",
+     5.1
+    ],
+    [
+     962,
+     "RETENCION A CUENTA IRPF",
+     4338.48
+    ],
+    [
+     20910,
+     "Cuota Empleado C.AdicSolidaria",
+     18.13
+    ]
+   ],
+   "total": 12139.01,
+   "totRet": 4714.9,
+   "pct": 35.74,
+   "net": 7424.11
+  },
+  "2026-10": {
+   "mes": "2026-10",
+   "guardada": "2026-11-26T17:38:24.824Z",
+   "bombero": "",
+   "dev": [
+    [
+     1,
+     "SUELDO BASE",
+     900.63
+    ],
+    [
+     2,
+     "ANTIGÜEDAD",
+     143.76
+    ],
+    [
+     3,
+     "COMPLEMENTO DE DESTINO",
+     550.01
+    ],
+    [
+     4,
+     "COMPLEMENTO ESPECÍFICO (T)",
+     1092.52
+    ],
+    [
+     74,
+     "ESPECÍFICO (FESTIVIDAD)",
+     126.2
+    ],
+    [
+     76,
+     "ESPECÍFICO (NOCTURNIDAD)",
+     129
+    ],
+    [
+     85,
+     "ESPECÍFICO (JDA. SÁBADOS)",
+     18.88
+    ],
+    [
+     179,
+     "ESPECÍFICO (ROTACIÓN 2)",
+     56.12
+    ],
+    [
+     212,
+     "GRATIFICACION VARIABLE E.",
+     506.94
+    ],
+    [
+     3550,
+     "LOCALIZACIÓN BOMBEROS",
+     228
+    ],
+    [
+     "X1",
+     "ROTACIÓN 1",
+     62.92
+    ]
+   ],
+   "ret": [
+    [
+     471,
+     "CUOTA SINDICAL",
+     16
+    ],
+    [
+     909,
+     "CUOTA OBRERA CONT.GRALS.",
+     310.54
+    ],
+    [
+     931,
+     "CUOTA OBRERA CONT.PROF.",
+     4.7
+    ],
+    [
+     962,
+     "RETENCION A CUENTA IRPF",
+     924.37
+    ]
+   ],
+   "total": 3814.98,
+   "totRet": 1255.61,
+   "pct": 24.23,
+   "net": 2559.37
+  },
+  "2026-11": {
+   "mes": "2026-11",
+   "guardada": "2026-11-26T17:38:30.031Z",
+   "bombero": "",
+   "dev": [
+    [
+     1,
+     "SUELDO BASE",
+     900.63
+    ],
+    [
+     2,
+     "ANTIGÜEDAD",
+     143.76
+    ],
+    [
+     3,
+     "COMPLEMENTO DE DESTINO",
+     550.01
+    ],
+    [
+     4,
+     "COMPLEMENTO ESPECÍFICO (T)",
+     1092.52
+    ],
+    [
+     74,
+     "ESPECÍFICO (FESTIVIDAD)",
+     126.2
+    ],
+    [
+     76,
+     "ESPECÍFICO (NOCTURNIDAD)",
+     150.5
+    ],
+    [
+     85,
+     "ESPECÍFICO (JDA. SÁBADOS)",
+     56.64
+    ],
+    [
+     179,
+     "ESPECÍFICO (ROTACIÓN 2)",
+     98.21
+    ],
+    [
+     212,
+     "GRATIFICACION VARIABLE E.",
+     506.94
+    ],
+    [
+     3550,
+     "LOCALIZACIÓN BOMBEROS",
+     228
+    ]
+   ],
+   "ret": [
+    [
+     471,
+     "CUOTA SINDICAL",
+     16
+    ],
+    [
+     909,
+     "CUOTA OBRERA CONT.GRALS.",
+     313.5
+    ],
+    [
+     931,
+     "CUOTA OBRERA CONT.PROF.",
+     4.74
+    ],
+    [
+     962,
+     "RETENCION A CUENTA IRPF",
+     938.31
+    ]
+   ],
+   "total": 3853.41,
+   "totRet": 1272.55,
+   "pct": 24.35,
+   "net": 2580.86
+  }
+ },
+ "real": {},
+ "cal": {
+  "turno": "D",
+  "ref": {
+   "2026": "2026-11-16"
+  },
+  "modo": "natural",
+  "regla16": false,
+  "fest": {
+   "2026-01-01": "Año Nuevo",
+   "2026-01-06": "Epifanía del Señor",
+   "2026-03-19": "San José",
+   "2026-03-27": "Fiesta local de Cartagena",
+   "2026-04-02": "Jueves Santo",
+   "2026-04-03": "Viernes Santo",
+   "2026-05-01": "Fiesta del Trabajo",
+   "2026-06-09": "Día de la Región de Murcia",
+   "2026-08-15": "Asunción de la Virgen",
+   "2026-09-25": "Fiesta local de Cartagena",
+   "2026-10-12": "Fiesta Nacional de España",
+   "2026-12-07": "Día de la Constitución",
+   "2026-12-08": "Inmaculada Concepción",
+   "2026-12-25": "Navidad",
+   "2027-01-01": "Año Nuevo",
+   "2027-01-06": "Epifanía del Señor",
+   "2027-01-07": "Fiesta local de Cartagena",
+   "2027-03-19": "San José",
+   "2027-03-25": "Jueves Santo",
+   "2027-03-26": "Viernes Santo",
+   "2027-05-01": "Fiesta del Trabajo",
+   "2027-06-09": "Día de la Región de Murcia",
+   "2027-09-24": "Fiesta local de Cartagena",
+   "2027-10-12": "Fiesta Nacional de España",
+   "2027-11-01": "Todos los Santos",
+   "2027-12-06": "Día de la Constitución",
+   "2027-12-08": "Inmaculada Concepción",
+   "2027-12-25": "Navidad"
+  },
+  "days": {
+   "2026-12-01": {
+    "loc": true,
+    "red": []
+   },
+   "2026-12-02": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-12-05": {
+    "gd": true
+   },
+   "2026-12-06": {
+    "loc": true
+   },
+   "2026-12-07": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-12-10": {
+    "gd": true
+   },
+   "2026-12-15": {
+    "gd": true
+   },
+   "2026-12-20": {
+    "gd": true
+   },
+   "2026-12-25": {
+    "gd": true
+   },
+   "2026-12-30": {
+    "gd": true,
+    "red": []
+   },
+   "2026-12-21": {
+    "loc": true
+   },
+   "2026-12-31": {
+    "loc": true
+   },
+   "2026-11-02": {
+    "red": [
+     {
+      "t": "RED horas",
+      "ini": "08:00",
+      "h": "8"
+     }
+    ]
+   },
+   "2026-11-05": {
+    "gd": true
+   },
+   "2026-11-06": {
+    "loc": true
+   },
+   "2026-11-10": {
+    "gd": true
+   },
+   "2026-11-12": {
+    "red": [
+     {
+      "t": "RED horas",
+      "ini": "08:00",
+      "h": "8"
+     }
+    ]
+   },
+   "2026-11-13": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-11-15": {
+    "gd": true,
+    "red": [
+     {
+      "t": "RED horas",
+      "ini": "08:00",
+      "h": "1"
+     }
+    ]
+   },
+   "2026-11-16": {
+    "loc": true,
+    "red": [
+     {
+      "t": "RED horas",
+      "ini": "08:00",
+      "h": "16"
+     }
+    ]
+   },
+   "2026-11-18": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-11-20": {
+    "gd": true
+   },
+   "2026-11-23": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-11-25": {
+    "gd": true
+   },
+   "2026-11-26": {
+    "loc": true,
+    "ev": []
+   },
+   "2026-11-28": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-11-29": {
+    "red": [
+     {
+      "t": "RED horas",
+      "ini": "08:00",
+      "h": "4"
+     }
+    ]
+   },
+   "2026-11-30": {
+    "gd": true
+   },
+   "2026-01-05": {
+    "gd": true,
+    "baja": true
+   },
+   "2026-01-09": {
+    "gd": true,
+    "baja": true
+   },
+   "2026-01-14": {
+    "gd": true,
+    "baja": true
+   },
+   "2026-01-19": {
+    "gd": true,
+    "baja": true
+   },
+   "2026-01-24": {
+    "gd": true,
+    "baja": true
+   },
+   "2026-01-29": {
+    "gd": true,
+    "baja": true
+   },
+   "2026-02-03": {
+    "gd": true,
+    "baja": true
+   },
+   "2026-02-08": {
+    "gd": true,
+    "baja": true
+   },
+   "2026-02-13": {
+    "gd": true,
+    "baja": true
+   },
+   "2026-02-18": {
+    "gd": true,
+    "baja": true
+   },
+   "2026-02-23": {
+    "gd": true,
+    "baja": true
+   },
+   "2026-02-28": {
+    "gd": true,
+    "baja": true
+   },
+   "2026-05-04": {},
+   "2026-05-09": {},
+   "2026-05-14": {},
+   "2026-05-19": {},
+   "2026-05-24": {},
+   "2026-05-29": {},
+   "2026-06-02": {},
+   "2026-06-07": {},
+   "2026-06-12": {},
+   "2026-06-17": {},
+   "2026-06-22": {},
+   "2026-06-27": {},
+   "2026-07-03": {
+    "gd": true,
+    "baja": true
+   },
+   "2026-07-05": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-07-07": {
+    "gd": true
+   },
+   "2026-07-09": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-07-11": {
+    "gd": true,
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-07-14": {
+    "loc": true
+   },
+   "2026-07-15": {
+    "gd": true
+   },
+   "2026-07-16": {
+    "loc": true
+   },
+   "2026-07-17": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-07-19": {
+    "gd": true
+   },
+   "2026-07-20": {
+    "loc": true,
+    "red": [
+     {
+      "t": "RED horas",
+      "ini": "08:00",
+      "h": "1"
+     }
+    ]
+   },
+   "2026-07-21": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-07-23": {
+    "gd": true,
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-07-26": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-07-27": {
+    "gd": true
+   },
+   "2026-07-28": {
+    "loc": true
+   },
+   "2026-07-29": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-07-31": {
+    "gd": true
+   },
+   "2026-08-01": {
+    "gd": true
+   },
+   "2026-08-03": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-08-05": {
+    "gd": true
+   },
+   "2026-08-06": {
+    "loc": true
+   },
+   "2026-08-07": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-08-09": {
+    "gd": true,
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-08-10": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-08-13": {
+    "gd": true
+   },
+   "2026-08-14": {
+    "loc": true
+   },
+   "2026-08-15": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-08-17": {
+    "gd": true
+   },
+   "2026-08-19": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-08-21": {
+    "gd": true,
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-08-23": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-08-25": {
+    "gd": true
+   },
+   "2026-08-26": {
+    "loc": true,
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-08-27": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-08-29": {
+    "gd": true
+   },
+   "2026-08-31": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-09-01": {
+    "gd": true,
+    "vac": true
+   },
+   "2026-09-05": {
+    "gd": true,
+    "vac": true
+   },
+   "2026-09-09": {
+    "gd": true,
+    "vac": true
+   },
+   "2026-09-13": {
+    "gd": true,
+    "vac": true
+   },
+   "2026-09-17": {
+    "gd": true,
+    "vac": true
+   },
+   "2026-09-21": {
+    "gd": true,
+    "vac": true
+   },
+   "2026-09-25": {
+    "gd": true,
+    "vac": true
+   },
+   "2026-09-29": {
+    "gd": true,
+    "vac": true
+   },
+   "2026-10-01": {
+    "gd": true
+   },
+   "2026-10-04": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-10-06": {
+    "gd": true
+   },
+   "2026-10-07": {
+    "loc": true
+   },
+   "2026-10-09": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-10-11": {
+    "gd": true
+   },
+   "2026-10-12": {
+    "loc": true
+   },
+   "2026-10-14": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-10-16": {
+    "gd": true,
+    "ev": [
+     {
+      "t": "aapp",
+      "h": "24",
+      "u": "d",
+      "anio": "2026"
+     }
+    ]
+   },
+   "2026-10-17": {
+    "loc": true
+   },
+   "2026-10-21": {
+    "gd": true
+   },
+   "2026-10-26": {
+    "gd": true
+   },
+   "2026-10-27": {
+    "loc": true,
+    "red": [
+     {
+      "t": "RED horas",
+      "ini": "08:00",
+      "h": "4"
+     }
+    ]
+   },
+   "2026-10-31": {
+    "gd": true
+   },
+   "2026-06-03": {
+    "gd": true
+   },
+   "2026-06-08": {
+    "gd": true
+   },
+   "2026-06-13": {
+    "gd": true
+   },
+   "2026-06-18": {
+    "gd": true
+   },
+   "2026-06-23": {
+    "gd": true,
+    "baja": true
+   },
+   "2026-06-28": {
+    "gd": true,
+    "baja": true
+   },
+   "2027-07-01": {},
+   "2027-07-02": {},
+   "2027-07-03": {},
+   "2027-07-04": {},
+   "2027-07-05": {},
+   "2027-07-06": {},
+   "2027-07-07": {},
+   "2027-07-08": {},
+   "2027-07-09": {},
+   "2027-07-10": {},
+   "2027-07-11": {},
+   "2027-07-12": {},
+   "2027-07-13": {},
+   "2027-07-14": {},
+   "2027-07-15": {},
+   "2027-07-16": {},
+   "2027-07-17": {},
+   "2027-07-18": {},
+   "2027-07-19": {},
+   "2027-07-20": {},
+   "2027-07-21": {},
+   "2027-07-22": {},
+   "2027-07-23": {},
+   "2027-07-24": {},
+   "2027-07-25": {},
+   "2027-07-26": {},
+   "2027-07-27": {},
+   "2027-07-28": {},
+   "2027-07-29": {},
+   "2027-07-30": {},
+   "2027-07-31": {},
+   "2026-11-04": {
+    "ev": []
+   },
+   "2026-03-05": {
+    "baja": true
+   },
+   "2026-03-10": {
+    "baja": true
+   },
+   "2026-03-15": {
+    "baja": true
+   },
+   "2026-03-20": {
+    "baja": true
+   },
+   "2026-03-25": {
+    "baja": true
+   },
+   "2026-03-30": {
+    "baja": true
+   },
+   "2026-04-04": {
+    "baja": true
+   },
+   "2026-04-09": {
+    "baja": true
+   },
+   "2026-04-14": {
+    "baja": true
+   },
+   "2026-04-19": {
+    "baja": true
+   },
+   "2026-04-24": {
+    "baja": true
+   },
+   "2026-04-29": {
+    "baja": true
+   },
+   "2027-01-01": {},
+   "2027-01-02": {},
+   "2027-01-04": {
+    "gd": true
+   },
+   "2027-01-05": {
+    "loc": true
+   },
+   "2027-01-19": {
+    "loc": true
+   },
+   "2027-03-04": {
+    "red": []
+   },
+   "2027-01-26": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2026-12-17": {
+    "red": []
+   },
+   "2026-12-22": {
+    "red": [
+     {
+      "t": "Retén",
+      "ini": "16:30",
+      "h": "8"
+     }
+    ]
+   },
+   "2026-12-26": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2027-01-06": {
+    "red": [
+     {
+      "t": "RED 24 h",
+      "ini": "08:00",
+      "h": "24"
+     }
+    ]
+   },
+   "2028-01-01": {
+    "gd": false
+   },
+   "2028-01-06": {
+    "gd": false
+   }
+  },
+  "rot": {
+   "on": true,
+   "ref": "2027-01-08",
+   "cada": "5",
+   "fin": "2027-06-30"
+  }
+ },
+ "mv": 3,
+ "perm": {
+  "lib": {},
+  "aapp": {},
+  "cursos": [],
+  "tipos": [],
+  "serv": {
+   "f": "2010-01-01",
+   "aapp": "next",
+   "vacad": "next"
+  },
+  "cupos": {
+   "2026": {
+    "aapp": {
+     "n": 48,
+     "u": "h"
+    },
+    "lib": {
+     "n": 72,
+     "u": "h"
+    },
+    "vac": {
+     "n": 8,
+     "u": "d"
+    },
+    "equiv": {
+     "aapp": 24,
+     "lib": 24,
+     "vac": 24,
+     "vacad": 24
+    }
+   },
+   "2027": {
+    "aapp": {
+     "n": 2,
+     "u": "d"
+    },
+    "lib": {
+     "n": 3,
+     "u": "d"
+    },
+    "vac": {
+     "n": 8,
+     "u": "d"
+    },
+    "equiv": {
+     "aapp": 24,
+     "lib": 24,
+     "vac": 24,
+     "vacad": 24
+    }
+   },
+   "2029": {
+    "aapp": {
+     "n": 2,
+     "u": "d"
+    },
+    "equiv": {
+     "aapp": 24
+    }
+   }
+  },
+  "fondos": {
+   "aapp": "#085400",
+   "lib": "#ba0606",
+   "vac": "#f29d00",
+   "baja": "#262626",
+   "vacad": "#145c00"
+  },
+  "deg": {
+   "aapp": "#05ad0b",
+   "lib": "#ffa203",
+   "vac": "#ffff00",
+   "baja": "#737373",
+   "vacad": "#c8e012"
+  }
+ },
+ "onb": true,
+ "loan": {
+  "total": "0",
+  "ini": "",
+  "pre": "0"
+ },
+ "tablas": {
+  "2027-01": {
+   "base": "945.6615",
+   "ant": "0",
+   "dest": "577.5105",
+   "esp": "1147.146",
+   "hx": "33.267885",
+   "sFest": "4.137",
+   "sNoct": "2.8245",
+   "sSab": "2.478",
+   "rate": {
+    "74": "33.1275",
+    "76": "22.575",
+    "85": "19.824",
+    "179": "14.7315",
+    "3550": "119.7"
+   },
+   "pagas": {
+    "310": "1424.724",
+    "327": "801.696",
+    "336": "1355.487",
+    "341": "1520.0535"
+   }
+  }
+ },
+ "tv": 15,
+ "vac": {
+  "h": "16",
+  "loc": "2"
+ },
+ "colores": {
+  "red": "#00d5ff",
+  "loc": "#f0b105",
+  "ev": "#00ad1d",
+  "vac": "#ffff00",
+  "gd": "#ff4242",
+  "lib": "#00ad1d",
+  "baja": "#666666",
+  "vacad": "#ffff00",
+  "fest": "#ff0000",
+  "bolsared": "#f73a00",
+  "bolsared2": "#ffff00",
+  "bolsa": "#f58300",
+  "bolsa2": "#ffff00",
+  "cur": "#7b00d4",
+  "hecho": "#30688b",
+  "hecho2": "#57bfff",
+  "rot": "#13171e",
+  "hoy": "#ff21c1",
+  "bolsaredpos": "#0f592b"
+ }
+}
