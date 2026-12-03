@@ -1721,4 +1721,20 @@ document.addEventListener("click",function(e){var t=e.target;if(!(t&&t.tagName==
   window.pickColor(t.value,function(hx){var el=(sel&&document.querySelector(sel))||t;el.value=hx;el.dispatchEvent(new Event("input",{bubbles:true}))},lab.replace(/^Color (de |del )?/,"Color de ").slice(0,60)||"Elegir color",function(ok){if(!ok)return;var el=(sel&&document.querySelector(sel))||t;el.dispatchEvent(new Event("change",{bubbles:true}))})},true);
 })();
 </script>
+<script id="perf">
+(function(){var rev=0;
+function bump(){rev++}
+["gdCounts","calHours","vacDays","baseCounts","vacAdj","locCount","baseHours"].forEach(function(n){
+  var f=window[n];if(typeof f!=="function")return;var c={},r=-1;
+  window[n]=function(){
+    if(window.__nomemo)return f.apply(this,arguments);
+    if(r!==rev){c={};r=rev}
+    var k=JSON.stringify(Array.prototype.slice.call(arguments,1));
+    if(Object.prototype.hasOwnProperty.call(c,k))return JSON.parse(c[k]);
+    var v=f.apply(this,arguments),j=JSON.stringify(v);if(j!==undefined)c[k]=j;return v}});
+var _r=window.render;if(typeof _r==="function")window.render=function(){bump();return _r.apply(this,arguments)};
+var _p=window.persist;if(typeof _p==="function")window.persist=function(){bump();return _p.apply(this,arguments)};
+["click","input","change","keydown","pointerdown"].forEach(function(t){document.addEventListener(t,bump,true)});
+})();
+</script>
 </body></html>

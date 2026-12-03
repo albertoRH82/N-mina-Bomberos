@@ -1,6 +1,6 @@
 // Service worker mínimo: hace la app instalable y permite abrirla sin conexión.
 // Siempre red primero (los datos de /api nunca se cachean); la copia guardada de la página solo se usa si no hay red.
-var C="nomina-v4";
+var C="nomina-v5";
 self.addEventListener("install",function(e){e.waitUntil(caches.open(C).then(function(c){return c.add("/")}).catch(function(){}));self.skipWaiting()});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(n){return n!==C}).map(function(n){return caches.delete(n)}))}).then(function(){return self.clients.claim()}))});
 self.addEventListener("fetch",function(e){
